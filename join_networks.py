@@ -279,8 +279,9 @@ def small_normalize(c, lost):
 
 
 def lost_length(H, c):
-    full = (H - H.mean(-1, keepdim=True)).pow(2).sum(-1)
-    return float((full - c.pow(2).sum(-1)).mean().clamp(min=0))
+    parts = zip(H.split(500), c.split(500))              # a part at a time, to save memory
+    gone = [(h - h.mean(-1, keepdim=True)).pow(2).sum(-1) - small.pow(2).sum(-1) for h, small in parts]
+    return float(torch.cat(gone).mean().clamp(min=0))
 
 
 def small_attention(s, z, last):
@@ -300,6 +301,8 @@ def shrink(net, own, pile, share, width, plain=0.3, study=2000, seed=9):
     pile = pile[torch.randperm(len(pile), device=device, generator=torch.Generator(device).manual_seed(seed))]
     net = fold(net, own, device)
     worth = measure(net, pile[:study])
+    if device.type == "cuda":
+        torch.cuda.empty_cache()                         # step 2 leaves many small gaps behind, a 6 GB card needs them back
     nq, nv, n1, n2 = sizes(worth, width, share)
     A, _ = stream_directions(worth, width, plain)
 
@@ -320,6 +323,7 @@ def shrink(net, own, pile, share, width, plain=0.3, study=2000, seed=9):
             after.append(o)
             middle.append(t.pop("middle"))
             inner.append({name: x.cpu() for name, x in t.items()})
+        del h, o, t                                      # they would keep the old stream in memory
         after, middle = torch.cat(after), torch.cat(middle)
         original = lambda name: torch.cat([t[name] for t in inner])
 
@@ -347,6 +351,7 @@ def shrink(net, own, pile, share, width, plain=0.3, study=2000, seed=9):
         del z
         s["wr"] = solve(f, after @ A - c)
         c = c + linear(f, s["wr"])
+        del f
         H = after
         small["B"].append(s)
     small["t"] = lost_length(H, c)
