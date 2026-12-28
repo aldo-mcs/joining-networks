@@ -35,14 +35,14 @@ To join four trained networks:
        python join_networks.py 1 4
        python join_networks.py 1 4 looks
 
-They take about @@A@@ and @@B@@ minutes on a laptop card (RTX 3050) and should print:
+They take about 3 and 4 minutes on a laptop card (RTX 3050) and should print:
 
 | | Right, plain | With grouping | With extra looks | Numbers | Work |
 |---|---|---|---|---|---|
-| one look | @@C@@ | @@D@@ | | @@E@@ | @@F@@ |
-| extra looks | | | @@G@@ | | @@H@@ on average |
+| one look | 54.1 | 56.7 | | 0.732 | 0.760 |
+| extra looks | | | 58.1 | | 0.977 on average |
 
-These are practice pictures from the training file, so the scores differ from the table above. Another card can change the last digit.
+These are practice pictures from the training file, so the scores differ from the table above. Another card can change the last digit: the first run of the last row, on the same card, gave 58.2.
 
 For your own networks see the top of `join_networks.py`. It is written for one type of transformer (7 blocks, 384 wide, 12 heads, patches of 4), and the sizes are at the top of the file. Other types need their own version of steps 1 to 4.
 
