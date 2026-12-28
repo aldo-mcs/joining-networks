@@ -1,0 +1,7 @@
+"""KD taught with 5,000 UNRELATED pictures (CIFAR-10) next to the KD taught with the pile. Practice set 1. Plain, with the published grouping step from the pile (rivaltable.py), and with six looks. kdother.py name """
+import os, sys, time; from vitdata import *; from core import Pile; from bare import last, looks, grouped; torch.set_grad_enabled(False); torch.set_num_threads(5); t0 = time.time(); nm = sys.argv[1]
+X, y, part = pictures(1); P, x, y = X[part == 1], X[part == 2], y[part == 2]; del X; p = torch.load(ROOT / f"runs/{nm}.pt", map_location=DEV); own = owned(4); g = torch.cat([torch.full((len(o),), i) for i, o in enumerate(own)]).to(DEV); ok = lambda S: (S.argmax(1) == y).float(); say = lambda n, S: print(f"{nm} | {n:20s} nobody says {float(ok(S).mean()) * 100:.1f} | right network {float((g[S.argmax(1)] == g[y]).float().mean()) * 100:.1f} | told {float(ok(S.masked_fill(g[None] != g[y][:, None], -math.inf)).mean()) * 100:.1f} | {time.time() - t0:.0f}s", flush=True)
+z, l = last(p, x); say("plain", z); f = ROOT / f"runs/table_{nm}.pt"
+if f.exists(): T = torch.load(f, map_location=DEV)
+else: Z, L = last(p, P); q = Pile(L.cpu(), L[:2].cpu()); q.mix(Z.cpu().softmax(1), Z[:2].cpu().softmax(1), tau=10., dim=128); torch.save(tuple(t.float().cpu() for t in q.table), f); T = tuple(t.float().to(DEV) for t in q.table)
+G = grouped(T, z, l); say("grouping", G); six = sum(grouped(T, *last(p, q(x))) for q in looks); say("grouping, six looks", six); torch.save(dict(y=y.cpu(), plain=z.cpu(), grouping=G.cpu(), six=six.cpu()), ROOT / f"runs/kdother_{nm}.pt")

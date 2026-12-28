@@ -1,0 +1,7 @@
+text set 1, 4 networks at full size, own scores as they are: nobody says 68.9, right network 69.9, told 95.2 | 34s
+finished, code 0, 0.6 minutes
+text set 1 | trained   last  | least squares 77.5 | softmax regression 81.8 (strength 1e-05) | 9s
+text set 1 | trained   every | least squares 82.9 | softmax regression 82.5 (strength 1e-07) | 49s
+text set 1 | untrained last  | least squares 74.4 | softmax regression 69.8 (strength 1e-05) | 57s
+text set 1 | untrained every | least squares 74.7 | softmax regression 71.8 (strength 1e-05) | 98s
+RESULT text set 1, 5,000 true labels: trained networks 82.9, untrained networks 74.7. Raw text: see textraw_*_1.log. Needed: trained at least 5 above both

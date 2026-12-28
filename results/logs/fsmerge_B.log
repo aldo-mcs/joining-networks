@@ -1,0 +1,4 @@
+vitfs_1_4_B_600_0.001 | plain                nobody says 41.3 | right network 49.1 | told 72.4 | 2s
+vitfs_1_4_B_600_0.001 | grouping             nobody says 44.9 | right network 53.3 | told 73.1 | 5s
+vitfs_1_4_B_600_0.001 | grouping, six looks  nobody says 45.7 | right network 53.5 | told 74.2 | 16s
+finished, code 0, 0.3 minutes

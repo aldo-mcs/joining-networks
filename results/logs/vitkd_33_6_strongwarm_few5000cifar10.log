@@ -1,0 +1,9 @@
+vitkd.py:28: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at python_variable_methods.cpp:821.)
+  if ep % SAY == SAY - 1 or ep == R - 1: o = {a: v.detach() for a, v in p.items()}; torch.save(dict(p=o, opt=opt.state_dict(), round=ep + 1), str(tmp) + "x"); os.replace(str(tmp) + "x", tmp); print(kind, "round", ep + 1, "loss", round(float(loss), 3), "| nobody says", right(o), f"| {time.time() - t0:.0f}s", flush=True)
+strongwarm round 120 loss 0.323 | nobody says not scored, fresh set | 1366s
+strongwarm round 240 loss 0.276 | nobody says not scored, fresh set | 2731s
+strongwarm round 360 loss 0.251 | nobody says not scored, fresh set | 4095s
+strongwarm round 480 loss 0.235 | nobody says not scored, fresh set | 5460s
+strongwarm round 600 loss 0.217 | nobody says not scored, fresh set | 6825s
+finished, code 0, 113.8 minutes

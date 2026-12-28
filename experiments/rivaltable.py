@@ -1,0 +1,3 @@
+"""The published grouping step for a rival, from its own last signals on the same unlabeled pile (128 directions, softness 10). No labels, scores nothing. rivaltable.py seed k name..."""
+import sys; from vitdata import *; from core import Pile; from bare import last; torch.set_grad_enabled(False); seed, k = int(sys.argv[1]), int(sys.argv[2]); X, _, part = pictures(seed); del _; P = X[part == 1]; del X
+for nm in sys.argv[3:]: p = torch.load(ROOT / f"runs/{nm}.pt", map_location=DEV); Z, L = last(p, P); q = Pile(L.cpu(), L[:2].cpu()); q.mix(Z.cpu().softmax(1), Z[:2].cpu().softmax(1), tau=10., dim=128); torch.save(tuple(t.float() for t in q.table), ROOT / f"runs/table_{nm}.pt"); print("saved table_" + nm, flush=True)

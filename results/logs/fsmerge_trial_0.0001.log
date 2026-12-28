@@ -1,0 +1,19 @@
+vitfs_1_4_A_100_0.0001 | pictures 5000 | trained numbers 3,439,872 | at the start 19.4
+one round 12.7s
+fsmerge.py:71: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at python_variable_methods.cpp:821.)
+  if (ep + 1) % max(1, rounds // 12) == 0 or ep == rounds - 1: torch.save(dict(q={a: v.detach() for a, v in q.items()}, opt=opt.state_dict(), round=ep + 1), str(tmp) + "x"); os.replace(str(tmp) + "x", tmp); print(f"{kind} lr {lr} round {ep + 1} loss {float(loss):.4f} | nobody says {right()} | {time.time() - t0:.0f}s", flush=True); assert math.isfinite(float(loss))
+A lr 0.0001 round 8 loss 0.3022 | nobody says 17.3 | 87s
+A lr 0.0001 round 16 loss 0.2831 | nobody says 17.2 | 171s
+A lr 0.0001 round 24 loss 0.2591 | nobody says 18.8 | 255s
+A lr 0.0001 round 32 loss 0.2465 | nobody says 18.8 | 338s
+A lr 0.0001 round 40 loss 0.2356 | nobody says 19.9 | 422s
+A lr 0.0001 round 48 loss 0.2331 | nobody says 20.4 | 509s
+A lr 0.0001 round 56 loss 0.2259 | nobody says 20.8 | 593s
+A lr 0.0001 round 64 loss 0.2293 | nobody says 21.0 | 676s
+A lr 0.0001 round 72 loss 0.2226 | nobody says 21.1 | 760s
+A lr 0.0001 round 80 loss 0.2145 | nobody says 21.2 | 843s
+A lr 0.0001 round 88 loss 0.2157 | nobody says 21.4 | 926s
+A lr 0.0001 round 96 loss 0.2139 | nobody says 21.3 | 1010s
+A lr 0.0001 round 100 loss 0.2174 | nobody says 21.4 | 1053s
+finished, code 0, 17.6 minutes

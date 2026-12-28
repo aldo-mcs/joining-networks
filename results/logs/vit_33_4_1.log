@@ -1,0 +1,12 @@
+network 1 of 4, set 33: 11275 pictures, 25 categories, from round 0
+round 25 loss 3.078 | fresh set, not scored | 223s
+round 50 loss 2.847 | fresh set, not scored | 447s
+round 75 loss 2.676 | fresh set, not scored | 670s
+round 100 loss 2.620 | fresh set, not scored | 893s
+round 125 loss 2.576 | fresh set, not scored | 1117s
+round 150 loss 2.432 | fresh set, not scored | 1340s
+round 175 loss 2.328 | fresh set, not scored | 1563s
+round 200 loss 2.201 | fresh set, not scored | 1787s
+round 225 loss 1.275 | fresh set, not scored | 2009s
+saved vit_33_4_1.pt
+finished, code 0, 33.5 minutes

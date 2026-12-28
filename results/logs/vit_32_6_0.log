@@ -1,0 +1,11 @@
+network 0 of 6, set 32: 7646 pictures, 17 categories, from round 0
+round 25 loss 2.794 | fresh set, not scored | 150s
+round 50 loss 2.567 | fresh set, not scored | 300s
+round 75 loss 2.479 | fresh set, not scored | 449s
+round 100 loss 2.334 | fresh set, not scored | 599s
+round 125 loss 2.298 | fresh set, not scored | 749s
+round 150 loss 2.191 | fresh set, not scored | 898s
+round 175 loss 2.151 | fresh set, not scored | 1048s
+round 200 loss 1.189 | fresh set, not scored | 1198s
+saved vit_32_6_0.pt
+finished, code 0, 20.0 minutes

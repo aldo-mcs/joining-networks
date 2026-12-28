@@ -1,0 +1,16 @@
+signals ready (10000, 1536) (10000, 1536) 31s
+fold 0 averages 77s
+fold 1 averages 122s
+fold 2 averages 167s
+fold 3 averages 212s
+fold 4 averages 258s
+RICH averages                       straight  5000 true labels, 5 folds | own scores 53.8 | with reader 57.9
+RICH averages                       curved    5000 true labels, 5 folds | own scores 53.8 | with reader 59.1
+fold 0 averages + quarters + spread 303s
+fold 1 averages + quarters + spread 348s
+fold 2 averages + quarters + spread 393s
+fold 3 averages + quarters + spread 439s
+fold 4 averages + quarters + spread 484s
+RICH averages + quarters + spread   straight  5000 true labels, 5 folds | own scores 53.8 | with reader 57.8
+RICH averages + quarters + spread   curved    5000 true labels, 5 folds | own scores 53.8 | with reader 58.0
+finished, code 0, 8.1 minutes

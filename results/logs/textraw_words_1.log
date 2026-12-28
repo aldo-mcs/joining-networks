@@ -1,0 +1,3 @@
+text set 1: 218 of 219 categories appear among the 5,000 labelled texts, most common category 0.8%
+text set 1 | words                  32243 counts | least squares 83.0 | softmax regression 83.0 (strength 1e-07) | 114s
+RESULT text set 1: best plain word-count reader 83.0, stop line 90 -> go on

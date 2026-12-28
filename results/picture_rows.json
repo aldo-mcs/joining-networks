@@ -1,0 +1,112 @@
+{
+ "4": {
+  "rows": [
+   "all 4 networks together (4 times the size), average score, as published",
+   "all 4 networks together (4 times the size), own scores as they are",
+   "JOINED in one network, main row",
+   "JOINED in one network, with the published grouping step",
+   "JOINED in one network, grouping, extra looks on close calls (average work)",
+   "   over budget: the same with six looks for every picture",
+   "KD, the authors' settings",
+   "KD, the authors' settings + grouping",
+   "   over budget: KD, the authors' settings + grouping, six looks for every picture",
+   "KD, strongest I could train (taught with 5,000 unrelated pictures)",
+   "KD, strongest I could train (taught with 5,000 unrelated pictures) + grouping",
+   "   over budget: KD, strongest I could train (taught with 5,000 unrelated pictures) + grouping, six looks for every picture",
+   "KD, strong, taught with the pile (strongwarm)",
+   "KD, strong, taught with the pile (strongwarm) + grouping",
+   "   over budget: KD, strong, taught with the pile (strongwarm) + grouping, six looks for every picture",
+   "KF-Gradient without labels, their target",
+   "KF-Gradient without labels, their target + grouping",
+   "   over budget: KF-Gradient without labels, their target + grouping, six looks for every picture",
+   "KF-Gradient without labels, better target",
+   "KF-Gradient without labels, better target + grouping",
+   "   over budget: KF-Gradient without labels, better target + grouping, six looks for every picture"
+  ],
+  "sets": [
+   31,
+   32,
+   33
+  ],
+  "size": [
+   0.731763507660872,
+   0.7316124794953882,
+   0.7293037474656776
+  ],
+  "work": [
+   0.7602014454898653,
+   0.7602530678363945,
+   0.7601144328722906
+  ],
+  "looks_size": [
+   0.45480799433961666,
+   0.4554344756689183,
+   0.4535881880744861
+  ],
+  "looks_average": [
+   0.9835687967353954,
+   0.9940639775866318,
+   0.9696813942995588
+  ],
+  "looks_one": [
+   0.48009414065643446,
+   0.48010819948623645,
+   0.48015914139989146
+  ]
+ },
+ "6": {
+  "rows": [
+   "all 6 networks together (6 times the size), average score, as published",
+   "all 6 networks together (6 times the size), own scores as they are",
+   "JOINED in one network, main row",
+   "JOINED in one network, with the published grouping step",
+   "JOINED in one network, grouping, extra looks on close calls (average work)",
+   "   over budget: the same with six looks for every picture",
+   "KD, the authors' settings",
+   "KD, the authors' settings + grouping",
+   "   over budget: KD, the authors' settings + grouping, six looks for every picture",
+   "KD, strongest I could train (taught with 5,000 unrelated pictures)",
+   "KD, strongest I could train (taught with 5,000 unrelated pictures) + grouping",
+   "   over budget: KD, strongest I could train (taught with 5,000 unrelated pictures) + grouping, six looks for every picture",
+   "KD, strong, taught with the pile (strongwarm)",
+   "KD, strong, taught with the pile (strongwarm) + grouping",
+   "   over budget: KD, strong, taught with the pile (strongwarm) + grouping, six looks for every picture",
+   "KF-Gradient without labels, their target",
+   "KF-Gradient without labels, their target + grouping",
+   "   over budget: KF-Gradient without labels, their target + grouping, six looks for every picture",
+   "KF-Gradient without labels, better target",
+   "KF-Gradient without labels, better target + grouping",
+   "   over budget: KF-Gradient without labels, better target + grouping, six looks for every picture"
+  ],
+  "sets": [
+   31,
+   32,
+   33
+  ],
+  "size": [
+   0.9097825638617522,
+   0.9056321448855074,
+   0.9090267884622096
+  ],
+  "work": [
+   0.9602865456512402,
+   0.9601954452620264,
+   0.9601732471097074
+  ],
+  "looks_size": [
+   0.6804735811760525,
+   0.6774817322549838,
+   0.6805951017377757
+  ],
+  "looks_average": [
+   0.9711897342375664,
+   0.9892252374544345,
+   0.9914507274792657
+  ],
+  "looks_one": [
+   0.7200932650454005,
+   0.720169796926956,
+   0.720164728607563
+  ]
+ }
+}

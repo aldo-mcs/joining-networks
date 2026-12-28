@@ -1,0 +1,10 @@
+22 KD warm, plain [88.78, 88.9, 98.84] | joined ahead by +1.74 +-0.34 39s
+22 KD warm, grouping [89.9, 90.2, 98.7] | joined ahead by +0.62 +-0.34 39s
+22 KD warm, final layer, averages [90.1, 90.48, 98.28] | joined ahead by +0.42 +-0.33  <- KD at its best 39s
+22 KD warm, final layer, averages and spread [90.06, 90.46, 98.38] | joined ahead by +0.46 +-0.33 39s
+22 KD random, plain [88.72, 88.9, 98.7] | joined ahead by +1.80 +-0.34 39s
+22 KD random, grouping [89.08, 89.38, 98.76] | joined ahead by +1.44 +-0.33 39s
+22 KD random, final layer, averages [89.18, 89.58, 98.08] | joined ahead by +1.34 +-0.33 39s
+22 KD random, final layer, averages and spread [89.14, 89.52, 98.14] | joined ahead by +1.38 +-0.33 39s
+saved 39s
+finished, code 0, 0.7 minutes

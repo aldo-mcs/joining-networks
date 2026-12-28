@@ -1,0 +1,16 @@
+vitkd.py:28: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at python_variable_methods.cpp:821.)
+  if ep % SAY == SAY - 1 or ep == R - 1: o = {a: v.detach() for a, v in p.items()}; torch.save(dict(p=o, opt=opt.state_dict(), round=ep + 1), str(tmp) + "x"); os.replace(str(tmp) + "x", tmp); print(kind, "round", ep + 1, "loss", round(float(loss), 3), "| nobody says", right(o), f"| {time.time() - t0:.0f}s", flush=True)
+strongwarm round 50 loss 0.451 | nobody says not scored, fresh set | 448s
+strongwarm round 100 loss 0.403 | nobody says not scored, fresh set | 895s
+strongwarm round 150 loss 0.305 | nobody says not scored, fresh set | 1341s
+strongwarm round 200 loss 0.363 | nobody says not scored, fresh set | 1788s
+strongwarm round 250 loss 0.279 | nobody says not scored, fresh set | 2235s
+strongwarm round 300 loss 0.284 | nobody says not scored, fresh set | 2682s
+strongwarm round 350 loss 0.247 | nobody says not scored, fresh set | 3128s
+strongwarm round 400 loss 0.276 | nobody says not scored, fresh set | 3575s
+strongwarm round 450 loss 0.286 | nobody says not scored, fresh set | 4022s
+strongwarm round 500 loss 0.239 | nobody says not scored, fresh set | 4469s
+strongwarm round 550 loss 0.291 | nobody says not scored, fresh set | 4915s
+strongwarm round 600 loss 0.261 | nobody says not scored, fresh set | 5362s
+finished, code 0, 89.4 minutes

@@ -1,0 +1,6 @@
+network 0 shrunk, 41s
+network 1 shrunk, 82s
+network 2 shrunk, 122s
+network 3 shrunk, 163s
+saved joined_32_4.pt: 0.7316 of one normal network's numbers, 0.7603 of its multiplications, grouping table included, 164s
+finished, code 0, 2.8 minutes

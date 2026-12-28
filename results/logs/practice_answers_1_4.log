@@ -1,0 +1,25 @@
+
+set 1, 4 networks, 5000 held-out training pictures (practice) | joined file: 0.7320 of one normal network's numbers, 0.7601 of its multiplications | extra-looks file: 0.4542 of the numbers, 0.9768 of the multiplications on average, 2.88 at most, looks 1..6 [3480, 291, 301, 142, 75, 711] | 122s
+  all 4 networks together (4 times the size), average score, as published                                          nobody says  50.1 | right network  55.3 | told  79.4 | main row ahead by  +4.1 +-0.4
+  all 4 networks together (4 times the size), own scores as they are                                               nobody says  53.6 | right network  59.5 | told  79.4 | main row ahead by  +0.5 +-0.3
+  JOINED in one network, main row                                                                                  nobody says  54.1 | right network  59.8 | told  79.5 | main row ahead by  +0.0 +-0.0
+  JOINED in one network, with the published grouping step                                                          nobody says  56.7 | right network  63.0 | told  79.2 | main row ahead by  -2.6 +-0.4
+  JOINED in one network, grouping, extra looks on close calls (average work)                                       nobody says  58.1 | right network  64.3 | told  79.6 | main row ahead by  -4.0 +-0.5
+     over budget: the same with six looks for every picture                                                        nobody says  58.6 | right network  64.7 | told  80.4 | main row ahead by  -4.5 +-0.6
+  KD, the authors' settings                                                                                        nobody says  49.1 | right network  55.8 | told  76.1 | main row ahead by  +5.0 +-0.7
+  KD, the authors' settings + grouping                                                                             nobody says  50.5 | right network  57.3 | told  76.2 | main row ahead by  +3.7 +-0.7
+     over budget: KD, the authors' settings + grouping, six looks for every picture                                nobody says  51.9 | right network  58.3 | told  77.4 | main row ahead by  +2.2 +-0.7
+  KD, strongest I could train (taught with 5,000 unrelated pictures)                                               nobody says  56.2 | right network  62.7 | told  78.7 | main row ahead by  -2.1 +-0.6
+  KD, strongest I could train (taught with 5,000 unrelated pictures) + grouping                                    nobody says  57.3 | right network  64.5 | told  78.7 | main row ahead by  -3.1 +-0.6
+     over budget: KD, strongest I could train (taught with 5,000 unrelated pictures) + grouping, six looks for every picture nobody says  58.4 | right network  65.1 | told  79.9 | main row ahead by  -4.3 +-0.6
+  KD, strong, taught with the pile (strongwarm)                                                                    nobody says  54.2 | right network  60.5 | told  79.5 | main row ahead by  -0.1 +-0.6
+  KD, strong, taught with the pile (strongwarm) + grouping                                                         nobody says  56.1 | right network  62.8 | told  79.2 | main row ahead by  -2.0 +-0.6
+     over budget: KD, strong, taught with the pile (strongwarm) + grouping, six looks for every picture            nobody says  58.1 | right network  64.6 | told  79.9 | main row ahead by  -3.9 +-0.6
+  KF-Gradient without labels, their target                                                                         nobody says  42.2 | right network  50.6 | told  70.2 | main row ahead by +11.9 +-0.7
+  KF-Gradient without labels, their target + grouping                                                              nobody says  43.4 | right network  51.7 | told  70.4 | main row ahead by +10.7 +-0.7
+     over budget: KF-Gradient without labels, their target + grouping, six looks for every picture                 nobody says  45.2 | right network  53.4 | told  72.2 | main row ahead by  +9.0 +-0.7
+  KF-Gradient without labels, better target                                                                        nobody says  44.0 | right network  52.6 | told  69.9 | main row ahead by +10.2 +-0.7
+  KF-Gradient without labels, better target + grouping                                                             nobody says  45.3 | right network  54.4 | told  70.2 | main row ahead by  +8.8 +-0.7
+     over budget: KF-Gradient without labels, better target + grouping, six looks for every picture                nobody says  47.2 | right network  55.9 | told  72.2 | main row ahead by  +6.9 +-0.7
+all sets scored and saved
+finished, code 0, 2.1 minutes

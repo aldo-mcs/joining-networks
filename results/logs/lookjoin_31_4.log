@@ -1,0 +1,6 @@
+network 0 shrunk and shown six looks, 46s
+network 1 shrunk and shown six looks, 91s
+network 2 shrunk and shown six looks, 135s
+network 3 shrunk and shown six looks, 180s
+saved joinedlooks_31_4.pt: 0.4548 of one normal network's numbers, 0.4801 of its multiplications for ONE look, extra looks while the gap is under 0.1885, average on the pile 0.980, 183s
+finished, code 0, 3.1 minutes

@@ -1,0 +1,4 @@
+torch
+numpy
+scipy     # only experiments/kfgrad.py and lib.py
+pyarrow   # only the text scripts

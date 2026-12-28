@@ -1,0 +1,13 @@
+text network 3 of 4, set 1: 52680 texts, 54 categories, from round 0
+round 1 loss 1.939 | own categories, own answers only 93.1 | 35s
+round 2 loss 1.063 | own categories, own answers only 94.9 | 69s
+round 3 loss 0.994 | own categories, own answers only 95.1 | 104s
+round 4 loss 0.955 | own categories, own answers only 95.2 | 138s
+round 5 loss 0.923 | own categories, own answers only 94.8 | 173s
+round 6 loss 0.901 | own categories, own answers only 95.4 | 208s
+round 7 loss 0.879 | own categories, own answers only 94.8 | 242s
+round 8 loss 0.869 | own categories, own answers only 95.3 | 277s
+round 9 loss 0.866 | own categories, own answers only 95.2 | 311s
+round 10 loss 0.865 | own categories, own answers only 95.3 | 346s
+saved text2_1_4_3.pt
+finished, code 0, 5.8 minutes

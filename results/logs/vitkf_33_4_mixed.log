@@ -1,0 +1,13 @@
+  level 0: 100 rounds, miss 0.000 of the targets' spread, 18s
+  level 1: 100 rounds, miss 0.026 of the targets' spread, 118s
+  level 2: 100 rounds, miss 0.065 of the targets' spread, 218s
+  level 3: 100 rounds, miss 0.074 of the targets' spread, 317s
+  level 4: 100 rounds, miss 0.080 of the targets' spread, 417s
+  level 5: 100 rounds, miss 0.089 of the targets' spread, 517s
+  level 6: 100 rounds, miss 0.080 of the targets' spread, 617s
+  level 7: 27 rounds, miss 0.280 of the targets' spread, 644s
+  level 8: 97 rounds, miss 0.176 of the targets' spread, 656s
+  level 8: 35 rounds, miss 0.177 of the targets' spread, 659s
+(Both files were saved before this. The error is in the last line of the script, which prints a practice score, and a fresh set has no practice pictures:)
+RuntimeError: cannot reshape tensor of 0 elements into shape [0, 64, -1] because the unspecified dimension size -1 can be any value and is ambiguous
+finished, code 1, 11.1 minutes

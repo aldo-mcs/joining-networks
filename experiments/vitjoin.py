@@ -1,0 +1,10 @@
+"""Joins k frozen transformers into ONE file inside one normal network's size and work. Settings frozen on 25 Dec 2026 (OPENING-RULES). Never sees a label, takes no training step, scores nothing.
+vitjoin.py seed k [reuse]      reuse: take the shrunk networks vitpack.py already made (practice set only)"""
+from vitsq import *; from core import Pile; torch.set_grad_enabled(False); t0 = time.time(); seed, k = int(sys.argv[1]), int(sys.argv[2]); share, d, mix = {4: (.19, 256, .3), 6: (.16, 208, .3)}[k]; DIM, TAU = 128, 10.
+X, _, part = pictures(seed); del _; P = X[part == 1]; del X; g = torch.Generator(DEV).manual_seed(9); fit = P[torch.randperm(len(P), device=DEV, generator=g)]; own = owned(k); reuse = "reuse" in sys.argv; old = torch.load(ROOT / f"runs/vitsmall_{seed}_{k}_s{share}_{d}_{mix}_raw.pt", map_location=DEV) if reuse else None; nets, Z, L = [], [], []
+for w in range(k):
+    if reuse: Q = old[w]
+    else: N = fold(torch.load(ROOT / f"runs/vit_{seed}_{k}_{w}.pt", map_location=DEV), own[w].to(DEV), True); R = study(N, fit[:2000]); Q = squeeze(N, R, fit, d, share, mix, True); del N, R
+    a = small(Q, P, feat=True); c = len(own[w]); Z.append(a[:, :c]); L.append(a[:, c:]); Q = {n: v for n, v in Q.items() if n != "pl"}; nets.append(Q); print(f"network {w} shrunk, {time.time() - t0:.0f}s", flush=True); torch.cuda.empty_cache() if DEV == "cuda" else None
+Z, L = torch.cat(Z, 1), torch.cat(L, 1); pile = Pile(L, L[:2]); pile.mix(Z.softmax(1), Z[:2].softmax(1), tau=TAU, dim=DIM); J = dict(nets=nets, table=tuple(t.float() for t in pile.table)); from bare import count, flat; s, m = count(J, P); assert s <= 1 and m <= 1, (s, m)
+move = lambda o: o.cpu() if torch.is_tensor(o) else {a: move(v) for a, v in o.items()} if isinstance(o, dict) else type(o)(move(v) for v in o) if isinstance(o, (list, tuple)) else o; torch.save(move(J), ROOT / f"runs/joined_{seed}_{k}.pt"); print(f"saved joined_{seed}_{k}.pt: {s:.4f} of one normal network's numbers, {m:.4f} of its multiplications, grouping table included, {time.time() - t0:.0f}s", flush=True)

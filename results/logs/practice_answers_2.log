@@ -1,0 +1,15 @@
+   (not trained yet: vitkd_2_4_theirs.pt)
+   (not trained yet: vitkd_2_4_strongwarm_few5000cifar10.pt)
+   (not trained yet: vitkd_2_4_strongwarm.pt)
+   (not trained yet: vitkf_2_4_mixed.pt)
+   (not trained yet: vitkf_2_4_mixed_own.pt)
+
+set 2, 4 networks, 5000 held-out training pictures (practice) | joined file: 0.7264 of one normal network's numbers, 0.7603 of its multiplications | extra-looks file: 0.4513 of the numbers, 0.9983 of the multiplications on average, 2.88 at most, looks 1..6 [3466, 275, 280, 132, 69, 778] | 41s
+  all 4 networks together (4 times the size), average score, as published                                          nobody says  51.0 | right network  56.1 | told  78.9 | main row ahead by  +3.7 +-0.4
+  all 4 networks together (4 times the size), own scores as they are                                               nobody says  54.9 | right network  60.7 | told  78.9 | main row ahead by  -0.2 +-0.3
+  JOINED in one network, main row                                                                                  nobody says  54.7 | right network  60.7 | told  78.4 | main row ahead by  +0.0 +-0.0
+  JOINED in one network, with the published grouping step                                                          nobody says  56.7 | right network  63.5 | told  78.1 | main row ahead by  -2.1 +-0.4
+  JOINED in one network, grouping, extra looks on close calls (average work)                                       nobody says  58.6 | right network  64.7 | told  79.3 | main row ahead by  -4.0 +-0.5
+     over budget: the same with six looks for every picture                                                        nobody says  59.8 | right network  65.6 | told  80.4 | main row ahead by  -5.1 +-0.6
+all sets scored and saved
+finished, code 0, 0.7 minutes

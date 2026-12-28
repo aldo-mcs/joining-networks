@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+data/*
+runs/*
+!data/README.md
+!runs/README.md

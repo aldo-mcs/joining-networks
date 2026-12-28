@@ -1,0 +1,12 @@
+network 2 of 4, set 31: 11294 pictures, 25 categories, from round 0
+round 25 loss 3.141 | fresh set, not scored | 223s
+round 50 loss 2.811 | fresh set, not scored | 446s
+round 75 loss 2.665 | fresh set, not scored | 669s
+round 100 loss 2.633 | fresh set, not scored | 893s
+round 125 loss 2.512 | fresh set, not scored | 1116s
+round 150 loss 2.446 | fresh set, not scored | 1339s
+round 175 loss 2.327 | fresh set, not scored | 1562s
+round 200 loss 2.334 | fresh set, not scored | 1786s
+round 225 loss 1.249 | fresh set, not scored | 2008s
+saved vit_31_4_2.pt
+finished, code 0, 33.5 minutes
