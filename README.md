@@ -20,6 +20,8 @@ Several finished networks, each trained on different categories, are joined into
 
 **What it does not do:** with six networks the copy trained by KD is ahead. Extra looks keep the *average* work under one normal network, but a single hard picture can cost more. The parts of the method are known, and the paper names their sources. On text the networks did not pass our first check, so there is no text result.
 
+**A simple rival, on practice pictures only** (added 30 December, not test scores): keep all four networks whole in 4 bits and let a small picker, trained without labels, choose which one answers. On practice set 2 it got 51.0%, with 1.07 times the file and 1.09 times the work of one normal network. The joined network got 58.6%, with 0.45 of the file and about the same work as one network. Rules, tables and limits are in `rules/RIVAL-RULES.md`.
+
 ## Try it
 
 You need Python, PyTorch and NumPy. This test uses random networks and takes about a minute without a graphics card:
@@ -61,6 +63,7 @@ This rebuilds Tables 1, 2, 4, 5 and 6 from the saved answers in `results/`. It n
 | `make_tables.py` | the paper's tables from the saved answers |
 | `experiments/` | the scripts we ran |
 | `rules/OPENING-RULES.md` | the rules, each written with its date before the scores it is about, and every later change |
+| `rules/RIVAL-RULES.md` | the same for the 4-bit rival with a picker |
 | `results/` | the picked category for each test picture, the sound scores, and the logs |
 
 ## Run the whole study again
@@ -80,6 +83,8 @@ All scripts are started from this folder. Times are for an RTX 3050 laptop card 
 | Practice score | `experiments/vitfinal.py practice strongwarm S K` | minutes |
 | Final score | `experiments/vitfinal.py dry`, then `freeze`, then `FINAL` (see the top of the file) | minutes |
 | Few pictures | `experiments/fewpics.py 100 500 2000` | 1 min each |
+| 4-bit rival with a picker, sets 1 and 2 | `experiments/rival.py bank 1 200`, `train 1 pile S,M`, `train 1 both S,M`, `train 1 both L`, `score 1`, then `bank 2 200`, `train 2 both S,M`, `score 2`. It needs the trained networks and the files of `lookjoin.py` | 2 hours |
+| Its checks | `experiments/rival.py check`. It also needs `vitfinal.py practice strongwarm S 4` for both sets, and `kdother.py vitkd_1_4_strongwarm_few5000cifar10` | 3 min |
 
 Sound uses ten networks of three words each. Practice sets are 1 and 2, the fresh ones 21 to 23.
 

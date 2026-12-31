@@ -1,0 +1,19 @@
+set 1: joined recipe 58.1, same answers as saved 4996 of 5000, work 0.976 | in 8 bits 57.2, work 0.985, file 0.246 (16 bits: 0.457), same answers 92.8 | 51s
+set 1: four networks in 4 bits 1.0313 of the file; same top answer on the pile pictures given to them [97.0, 98.1, 97.4, 97.4] | 69s
+set 1: all four at full size, own scores 53.6, with grouping 56.2 (known 53.6 and 56.2) | 77s
+   orientation, full-size copy as picker, plain    A alone : unrounded 56.0, 4 bits 56.0, right network 62.9 | 86s
+   orientation, full-size copy as picker, plain    B x0.5  : unrounded 56.2, 4 bits 56.4, right network 62.9 | 86s
+   orientation, full-size copy as picker, plain    B x1    : unrounded 56.4, 4 bits 56.3, right network 62.9 | 86s
+   orientation, full-size copy as picker, grouping A alone : unrounded 57.4, 4 bits 57.4, right network 65.0 | 86s
+   orientation, full-size copy as picker, grouping B x0.5  : unrounded 57.8, 4 bits 57.7, right network 65.0 | 86s
+   orientation, full-size copy as picker, grouping B x1    : unrounded 57.9, 4 bits 57.8, right network 65.0 | 86s
+   orientation, full-size copy as picker, six      A alone : unrounded 58.0, 4 bits 57.9, right network 65.2 | 86s
+   orientation, full-size copy as picker, six      B x0.5  : unrounded 58.8, 4 bits 58.6, right network 65.2 | 86s
+   orientation, full-size copy as picker, six      B x1    : unrounded 58.5, 4 bits 58.5, right network 65.2 | 86s
+   perfect picker: unrounded 79.4, 4 bits 78.8 | 86s
+set 2: joined recipe 58.6, same answers as saved 4998 of 5000, work 0.997 | in 8 bits 58.1, work 1.000, file 0.245 (16 bits: 0.454), same answers 93.8 | 135s
+set 2: four networks in 4 bits 1.0313 of the file; same top answer on the pile pictures given to them [96.8, 98.0, 97.5, 97.1] | 153s
+picker S: 70676 numbers = 0.0112 of the file, work 0.0265 | 153s
+picker M: 242050 numbers = 0.0384 of the file, work 0.0923 | 153s
+picker L: 1084196 numbers = 0.1720 of the file, work 0.4174 | 153s
+[safe] finished, code 0, 2.6 min, free memory and commit now [13.9, 24.2] lowest [12.3, 20.6]

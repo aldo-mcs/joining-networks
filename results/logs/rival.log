@@ -1,0 +1,85 @@
+start Wed Dec 30 14:35:45 CST 2026
+set 1: 50000 pictures with answers | 173s
+set 1: 100000 pictures with answers | 444s
+set 1: 150000 pictures with answers | 715s
+set 1: 200000 pictures with answers | 987s
+set 1: 250000 pictures with answers | 1259s
+set 1: 300000 pictures with answers | 1530s
+set 1: 350000 pictures with answers | 1802s
+set 1: 400000 pictures with answers | 2074s
+[safe] finished, code 0, 34.6 min, free memory and commit now [12.9, 24.1] lowest [10.3, 19.3]
+set 1, pile, S+M: step 2000, loss of the last one 1.157 | 110s
+set 1, pile, S+M: step 4000, loss of the last one 1.008 | 218s
+set 1, pile, S+M: step 6000, loss of the last one 0.988 | 326s
+set 1, pile, S+M: step 8000, loss of the last one 0.860 | 434s
+set 1, pile, S+M: step 10000, loss of the last one 0.803 | 542s
+set 1, pile, S+M: step 12000, loss of the last one 0.836 | 650s
+[safe] finished, code 0, 10.9 min, free memory and commit now [14.0, 24.1] lowest [10.0, 19.1]
+set 1, both, S+M: step 2000, loss of the last one 1.207 | 110s
+set 1, both, S+M: step 4000, loss of the last one 1.037 | 218s
+set 1, both, S+M: step 6000, loss of the last one 0.926 | 326s
+set 1, both, S+M: step 8000, loss of the last one 0.892 | 434s
+set 1, both, S+M: step 10000, loss of the last one 0.867 | 542s
+set 1, both, S+M: step 12000, loss of the last one 0.839 | 650s
+[safe] finished, code 0, 10.9 min, free memory and commit now [14.0, 24.2] lowest [11.2, 19.2]
+set 1, both, L: step 2000, loss of the last one 0.921 | 101s
+set 1, both, L: step 4000, loss of the last one 0.756 | 199s
+set 1, both, L: step 6000, loss of the last one 0.703 | 297s
+set 1, both, L: step 8000, loss of the last one 0.639 | 395s
+set 1, both, L: step 10000, loss of the last one 0.649 | 493s
+set 1, both, L: step 12000, loss of the last one 0.607 | 591s
+[safe] finished, code 0, 9.9 min, free memory and commit now [14.1, 24.2] lowest [11.3, 18.7]
+set 1: joined recipe 58.1, in 8 bits 57.2, perfect picker 78.8 (unrounded 79.4), all four run every time with own scores 53.6 | 64s
+   pile  S own scores A alone: rival 45.9 (unrounded 46.0), right network 53.5, picker alone 42.0, file 1.043, work 1.027 | against joined -12.2 (95% range -13.6 to -10.8, only the first right 369, only the second 981) | 65s
+   pile  S own scores B x0.5 : rival 46.0 (unrounded 46.2), right network 53.5, picker alone 42.0, file 1.043, work 1.027 | against joined -12.2 (95% range -13.6 to -10.8, only the first right 363, only the second 971) | 65s
+   pile  S own scores B x1   : rival 45.4 (unrounded 45.6), right network 53.5, picker alone 42.0, file 1.043, work 1.027 | against joined -12.7 (95% range -14.1 to -11.3, only the first right 362, only the second 999) | 65s
+   pile  S grouping   A alone: rival 45.4 (unrounded 45.7), right network 52.9, picker alone 41.6, file 1.043, work 1.027 | against joined -12.7 (95% range -14.1 to -11.3, only the first right 339, only the second 973) | 65s
+   pile  S grouping   B x0.5 : rival 45.4 (unrounded 45.5), right network 52.9, picker alone 41.6, file 1.043, work 1.027 | against joined -12.7 (95% range -14.1 to -11.3, only the first right 335, only the second 970) | 65s
+   pile  S grouping   B x1   : rival 44.5 (unrounded 44.8), right network 52.9, picker alone 41.6, file 1.043, work 1.027 | against joined -13.6 (95% range -15.0 to -12.2, only the first right 330, only the second 1011) | 65s
+   pile  M own scores A alone: rival 50.1 (unrounded 50.5), right network 57.4, picker alone 47.9, file 1.070, work 1.092 | against joined -8.1 (95% range -9.3 to -6.8, only the first right 351, only the second 754) | 66s
+   pile  M own scores B x0.5 : rival 50.5 (unrounded 50.6), right network 57.4, picker alone 47.9, file 1.070, work 1.092 | against joined -7.6 (95% range -8.9 to -6.4, only the first right 355, only the second 737) | 66s
+   pile  M own scores B x1   : rival 50.1 (unrounded 50.2), right network 57.4, picker alone 47.9, file 1.070, work 1.092 | against joined -8.1 (95% range -9.3 to -6.8, only the first right 351, only the second 754) | 66s
+   pile  M grouping   A alone: rival 49.7 (unrounded 50.1), right network 56.8, picker alone 47.6, file 1.071, work 1.092 | against joined -8.4 (95% range -9.7 to -7.1, only the first right 344, only the second 765) | 66s
+   pile  M grouping   B x0.5 : rival 49.9 (unrounded 50.0), right network 56.8, picker alone 47.6, file 1.071, work 1.092 | against joined -8.2 (95% range -9.5 to -7.0, only the first right 345, only the second 757) | 66s
+   pile  M grouping   B x1   : rival 49.3 (unrounded 49.5), right network 56.8, picker alone 47.6, file 1.071, work 1.092 | against joined -8.9 (95% range -10.2 to -7.6, only the first right 342, only the second 785) | 66s
+   both  S own scores A alone: rival 45.0 (unrounded 44.9), right network 52.3, picker alone 40.6, file 1.043, work 1.027 | against joined -13.2 (95% range -14.6 to -11.8, only the first right 343, only the second 1001) | 66s
+   both  S own scores B x0.5 : rival 44.6 (unrounded 45.0), right network 52.3, picker alone 40.6, file 1.043, work 1.027 | against joined -13.5 (95% range -14.9 to -12.1, only the first right 332, only the second 1008) | 66s
+   both  S own scores B x1   : rival 44.1 (unrounded 44.4), right network 52.3, picker alone 40.6, file 1.043, work 1.027 | against joined -14.0 (95% range -15.4 to -12.6, only the first right 328, only the second 1027) | 66s
+   both  S grouping   A alone: rival 45.2 (unrounded 45.2), right network 52.2, picker alone 40.6, file 1.043, work 1.027 | against joined -13.0 (95% range -14.3 to -11.6, only the first right 335, only the second 983) | 66s
+   both  S grouping   B x0.5 : rival 44.6 (unrounded 45.1), right network 52.2, picker alone 40.6, file 1.043, work 1.027 | against joined -13.5 (95% range -14.9 to -12.1, only the first right 318, only the second 993) | 66s
+   both  S grouping   B x1   : rival 43.9 (unrounded 44.2), right network 52.2, picker alone 40.6, file 1.043, work 1.027 | against joined -14.2 (95% range -15.6 to -12.8, only the first right 314, only the second 1023) | 66s
+   both  M own scores A alone: rival 50.7 (unrounded 50.9), right network 58.4, picker alone 48.7, file 1.070, work 1.092 | against joined -7.4 (95% range -8.7 to -6.2, only the first right 359, only the second 731) | 67s
+   both  M own scores B x0.5 : rival 51.1 (unrounded 51.4), right network 58.4, picker alone 48.7, file 1.070, work 1.092 | against joined -7.0 (95% range -8.3 to -5.7, only the first right 364, only the second 713) | 67s
+   both  M own scores B x1   : rival 50.8 (unrounded 50.9), right network 58.4, picker alone 48.7, file 1.070, work 1.092 | against joined -7.4 (95% range -8.6 to -6.1, only the first right 361, only the second 729) | 67s
+   both  M grouping   A alone: rival 50.4 (unrounded 50.5), right network 57.9, picker alone 48.1, file 1.071, work 1.092 | against joined -7.8 (95% range -9.0 to -6.5, only the first right 341, only the second 729) | 67s
+   both  M grouping   B x0.5 : rival 50.6 (unrounded 50.8), right network 57.9, picker alone 48.1, file 1.071, work 1.092 | against joined -7.5 (95% range -8.8 to -6.2, only the first right 342, only the second 717) | 67s
+   both  M grouping   B x1   : rival 50.1 (unrounded 50.4), right network 57.9, picker alone 48.1, file 1.071, work 1.092 | against joined -8.0 (95% range -9.3 to -6.7, only the first right 339, only the second 739) | 67s
+   both  L own scores A alone: rival 54.6 (unrounded 54.8), right network 62.3, picker alone 53.9, file 1.203, work 1.417 | against joined -3.5 (95% range -4.7 to -2.4, only the first right 374, only the second 551) | 68s
+   both  L own scores B x0.5 : rival 55.4 (unrounded 55.4), right network 62.3, picker alone 53.9, file 1.203, work 1.417 | against joined -2.7 (95% range -3.9 to -1.5, only the first right 397, only the second 533) | 68s
+   both  L own scores B x1   : rival 55.2 (unrounded 55.5), right network 62.3, picker alone 53.9, file 1.203, work 1.417 | against joined -2.9 (95% range -4.1 to -1.7, only the first right 395, only the second 542) | 68s
+   both  L grouping   A alone: rival 54.0 (unrounded 54.3), right network 61.8, picker alone 53.5, file 1.208, work 1.417 | against joined -4.1 (95% range -5.3 to -2.9, only the first right 357, only the second 563) | 69s
+   both  L grouping   B x0.5 : rival 54.7 (unrounded 55.1), right network 61.8, picker alone 53.5, file 1.208, work 1.417 | against joined -3.4 (95% range -4.6 to -2.2, only the first right 379, only the second 548) | 69s
+   both  L grouping   B x1   : rival 54.5 (unrounded 54.7), right network 61.8, picker alone 53.5, file 1.208, work 1.417 | against joined -3.6 (95% range -4.8 to -2.4, only the first right 382, only the second 563) | 69s
+best inside the allowance: {'src': 'both', 'kind': 'M', 'table': 'own scores', 'reading': 'B x0.5', 'right': 51.13999843597412, 'unrounded': 51.39999985694885, 'picked': 58.4, 'alone': 48.7, 'file': 1.0696995456463594, 'work': 1.0922902929684202} | 69s
+[safe] finished, code 0, 1.2 min, free memory and commit now [14.0, 24.1] lowest [12.4, 21.4]
+set 2: 50000 pictures with answers | 281s
+set 2: 100000 pictures with answers | 552s
+set 2: 150000 pictures with answers | 824s
+set 2: 200000 pictures with answers | 1095s
+set 2: 250000 pictures with answers | 1367s
+set 2: 300000 pictures with answers | 1639s
+set 2: 350000 pictures with answers | 1911s
+set 2: 400000 pictures with answers | 2183s
+[safe] finished, code 0, 36.4 min, free memory and commit now [13.0, 24.1] lowest [10.6, 19.3]
+set 2, both, S+M: step 2000, loss of the last one 1.235 | 111s
+set 2, both, S+M: step 4000, loss of the last one 1.017 | 219s
+set 2, both, S+M: step 6000, loss of the last one 1.029 | 327s
+set 2, both, S+M: step 8000, loss of the last one 0.900 | 434s
+set 2, both, S+M: step 10000, loss of the last one 0.875 | 542s
+set 2, both, S+M: step 12000, loss of the last one 0.886 | 650s
+[safe] finished, code 0, 10.9 min, free memory and commit now [13.9, 24.1] lowest [10.4, 19.1]
+set 2: joined recipe 58.6, in 8 bits 58.1, perfect picker 77.7 (unrounded 78.9), all four run every time with own scores 54.8 | 64s
+   both  M own scores B x0.5 : rival 51.0 (unrounded 51.4), right network 58.6, picker alone 48.3, file 1.070, work 1.092 | against joined -7.6 (95% range -8.9 to -6.4, only the first right 346, only the second 728) | 64s
+best inside the allowance: {'src': 'both', 'kind': 'M', 'table': 'own scores', 'reading': 'B x0.5', 'right': 50.98000168800354, 'unrounded': 51.419997215270996, 'picked': 58.6, 'alone': 48.3, 'file': 1.0696995456463594, 'work': 1.0922902929684202} | 65s
+[safe] finished, code 0, 1.1 min, free memory and commit now [13.9, 24.1] lowest [12.4, 21.6]
+end Wed Dec 30 16:31:40 CST 2026
